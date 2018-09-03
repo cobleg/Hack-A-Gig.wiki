@@ -13,6 +13,7 @@ This section provides a list of tasks to deliver a predictive algorithm that acc
 
 ## Prepare data for exploratory analysis
 * Link data files to facilitate exploration of relationships between variables.
+* Identify and flag missing values, outliers.
 * Create time index, binary variables for the time of day, week and year.
 * Combine data into stacked files
 ## Explore the data
