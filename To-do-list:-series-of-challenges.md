@@ -1,0 +1,18 @@
+# Introduction
+This section provides a list of tasks to deliver a predictive algorithm that accurately forecasts demand for small groups of electricity consumers and individuals.
+
+Place your code under each task description.
+
+# Task list
+## Download data
+* Script for downloading the data from: https://www.kaggle.com/jeanmidev/smart-meters-in-london
+* Read the data into a data analysis application (e.g. Python/Anaconda, R, SAS)
+* Link time-series energy data with structural data
+* Create line plots
+## Prepare data for exploratory analysis
+## Explore the data
+## Prepare the data for use in deep learning neural networks
+## Establish a test harness
+## Apply candidate models
+## Assess performance
+## Make a recommendation
