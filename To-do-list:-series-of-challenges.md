@@ -8,7 +8,7 @@ This section provides a list of tasks to deliver a predictive algorithm that acc
 # Task list
 ## Download data
 * Script for downloading the data from: https://www.kaggle.com/jeanmidev/smart-meters-in-london
-* Read the data into a data analysis application (e.g. Python/Anaconda, R, SAS)
+* Read the data into a data analysis application (e.g. Python/Anaconda, R, SAS, Weka)
 * Link time-series energy data with structural data
 ## Prepare data for exploratory analysis
 * Link data files to facilitate exploration of relationships between variables.
