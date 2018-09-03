@@ -1,9 +1,9 @@
 # Introduction
 This section provides a list of tasks to deliver a predictive algorithm that accurately forecasts demand for small groups of electricity consumers and individuals.
 
-Providing code for each task is essential to be considered for the next stage of this project.
-
-Place your code under each task description.
+* Providing code for each task is essential to be considered for the next stage of this project.
+* Place your code under each task description.
+* Post the code on Github and provide a link to me. Extra credit given for sharing with others to help get them over basic code-related challenges.
 
 # Task list
 ## Download data
