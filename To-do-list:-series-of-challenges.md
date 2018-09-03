@@ -1,5 +1,5 @@
 # Introduction
-This section provides a list of tasks to deliver a predictive algorithm that accurately forecasts demand for small groups of electricity consumers and individuals.
+This section provides a list of tasks to deliver a predictive algorithm that accurately forecasts demand for small groups of electricity consumers and individuals. Additional credit will be awarded for methods that could feed into advisory applications to warn customers about high bill moments, giving them insight into the underlying causes of fluctuations in their electricity consumption.
 
 * Providing code for each task is essential to be considered for the next stage of this project.
 * Place your code under each task description.
