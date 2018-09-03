@@ -12,12 +12,15 @@ This section provides a list of tasks to deliver a predictive algorithm that acc
 * Link time-series energy data with structural data
 
 ## Prepare data for exploratory analysis
-* Create a table of summary statistics for both the time-series and structural variables.
+* Link data files to facilitate exploration of relationships between variables.
+* Create time index, binary variables for the time of day, week and year.
+* Combine data into stacked files
+## Explore the data
+* Create a table of summary statistics (i.e. min, mean, median, max, std. dev., range, the coefficient of variation) for both the time-series and structural variables.
 * Create line plots for time-series data over the following intervals: 24 hours of the day; days of the week; months of the year.
 * Create scatter plots of temperature, wind etc. versus electricity consumption.
 * Create other visualisations of the data to understand the impact of consumer segmentation on electricity consumption.
 * Create clustering visualisation to show interesting patterns in the data.
-## Explore the data
 ## Prepare the data for use in deep learning neural networks
 ## Establish a test harness
 ## Apply candidate models
