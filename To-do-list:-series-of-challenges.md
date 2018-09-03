@@ -29,7 +29,7 @@ This section provides a list of tasks to deliver a predictive algorithm that acc
 For information, see this article: https://machinelearningmastery.com/create-algorithm-test-harness-scratch-python/
 ## Apply candidate models
 * Create a list of candidate predictive algorithms
-* 
+* Apply algorithms in test harness.
 ## Assess performance
 * Select and define the appropriate loss functions
 ## Make a recommendation
