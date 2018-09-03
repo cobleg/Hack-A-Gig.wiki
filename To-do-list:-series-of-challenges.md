@@ -23,7 +23,14 @@ This section provides a list of tasks to deliver a predictive algorithm that acc
 * Create clustering visualisation to show interesting patterns in the data.
 * Apply any unsupervised learning methods to better understand the patterns in the data.
 ## Prepare the data for use in deep learning neural networks
+* Establish train, test and validate data sets.
+* Structure data to feed into MLPs, CNNs etc.
 ## Establish a test harness
+For information, see this article: https://machinelearningmastery.com/create-algorithm-test-harness-scratch-python/
 ## Apply candidate models
+* Create a list of candidate predictive algorithms
+* 
 ## Assess performance
+* Select and define the appropriate loss functions
 ## Make a recommendation
+* Write a short summary outlining the reasons for recommending a particular algorithm in terms of: ease of application; accuracy; ability to audit the model; reliability; and degree of insight the model generates.
