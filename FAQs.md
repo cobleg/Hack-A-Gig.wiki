@@ -2,7 +2,7 @@
 One of the key objectives is collaboration and transfer of knowledge. My simple approach is to conduct a survey at the end of our trial as part of a debriefing process. In the survey questionnaire, I would just ask people who identify themselves as beginners or novices to nominate the person that helped them overcome any difficulties during the coding process.
 
 ## Evaluation scorecard
-### are you accessing the a team or an individual?  How to relate to the "teams meet criteria" in slide 19? 
+### Are you accessing the a team or an individual?  How to relate to the "teams meet criteria" in slide 19? 
 We are assessing both individuals and teams, with a heavy emphasis on the team. The core challenges to complete are listed here:  https://github.com/cobleg/Power-Monitoring/wiki/To-do-list:-series-of-challenges. It is necessary to complete each challenge for the team to be successful. The debrief will highlight the individuals that had the knowledge to actually deliver the solution. 
 
 Note that the cash prize will be awarded to the teams that satisfy all of the challenges in the smart meter problem.
