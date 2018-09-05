@@ -11,7 +11,18 @@ Note that the cash prize will be awarded to the teams that satisfy all of the ch
 We emphasise getting the work done in a collaborative, sharing process. The collaboration and getting the work done are not separable. There is a hard deadline of 19 October 2018.  
 
 ## What are the baseline criteria? E.g. loss function and/or accuracy or something else.  I think it is important these criteria are stated upfront, so the members are informed.
-Addressing each challenge (https://github.com/cobleg/Power-Monitoring/wiki/To-do-list:-series-of-challenges) and satisfying the judging panel on the questions on the slide.
+Addressing each challenge (https://github.com/cobleg/Power-Monitoring/wiki/To-do-list:-series-of-challenges) and satisfying the judging panel questions:
+
+* Design​
+* Can we understand it? (Yes/No)​
+* Can we apply it? (Yes/No)​
+* Is it flexible? (Yes/No)​
+* Narrative​
+* Does the story make sense? (Yes/No)​
+* Is it simple and based on verifiable evidence? (Yes/No)​
+* Collaboration​
+* Good team player? ​
+* Willing to share knowledge?​
 
 We are de-emphasising having the most accurate algorithm. We only need an algorithm that is accurate enough. That allows for more than one team to win. This is not a winner takes all competition.
 
