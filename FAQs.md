@@ -26,7 +26,7 @@ Addressing each challenge (https://github.com/cobleg/Power-Monitoring/wiki/To-do
 
 We are de-emphasising having the most accurate algorithm. We only need an algorithm that is accurate enough. That allows for more than one team to win. This is not a winner takes all competition.
 
-## Timeline: do you mean WP keep all the IPs by participants "hand over of code"?  In most of the hackathons (at least those I participated), the IPs belongs to the developers.  
+## Timeline: what do you mean by "hand over of code"? Do you mean WP keep all the intellectual property by participants   In most of the hackathons (at least those I participated), the intellectual property belongs to the developers.  
 
 No, we really want the knowledge transfer on which algorithms work best for the data and how to apply them. Obviously having access to the code makes that easier. If participants don’t want to handover the code we would still want them to explain how to apply the method. Part of the challenge requirement is our ability to audit the model. If we can’t do that then it is unlikely to be awarded a share of the prize.
 
