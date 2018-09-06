@@ -44,7 +44,7 @@ We are de-emphasising having the most accurate algorithm. We only need an algori
 ## Where is the data?
 Solar PV data is here: https://github.com/bevancole/WP_PV_Image_Analysis/wiki
 
-Smart meter data is here: https://github.com/bevancole/WP_PV_Image_Analysis/wiki
+Smart meter data is here: https://www.kaggle.com/jeanmidev/smart-meters-in-london
 
 # Other matters
 ## Intellectual Property
