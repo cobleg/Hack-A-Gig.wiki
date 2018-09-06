@@ -40,7 +40,14 @@ Addressing each challenge (https://github.com/cobleg/Power-Monitoring/wiki/To-do
 
 We are de-emphasising having the most accurate algorithm. We only need an algorithm that is accurate enough. That allows for more than one team to win. This is not a winner takes all competition.
 
-# Intellectual Property
+# Data
+## Where is the data?
+Solar PV data is here: https://github.com/bevancole/WP_PV_Image_Analysis/wiki
+
+Smart meter data is here: https://github.com/bevancole/WP_PV_Image_Analysis/wiki
+
+# Other matters
+## Intellectual Property
 what do you mean by "hand over of code"? Do you mean WP keep all the intellectual property by participants   In most of the hackathons the intellectual property developed during a hackathon belongs to the developers.  
 
 First, we are not pursuing cutting-edge development. That's not necessary for our needs. Our main objective is learning how to apply machine learning to solve business problems. We are just asking for your help in developing a good process and guidance on which methods are best for a given business problem.
