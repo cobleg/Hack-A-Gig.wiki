@@ -11,5 +11,5 @@ The objective of this project is to curate information about monitoring electric
 # Useful information & links
 We're working with the [Perth Machine Learning Group](https://www.pmlg.org/projects).
 
-I recommend the Fast.AI course for learning about Deep Learning methods. Also, check out Dr Jason Brownlee's excellent books and other materials on machine learning topics at [this site](https://machinelearningmastery.com).
+We recommend the [Fast.AI course](http://course.fast.ai/index.html) for learning about Deep Learning methods. Also, check out Dr Jason Brownlee's excellent books and other materials on machine learning topics at [this site](https://machinelearningmastery.com).
 
