@@ -9,7 +9,7 @@ In Phase 1, we are seeking a few outcomes simultaneously:
 - Encouraging collaboration and knowledge sharing.
 - Identifying the outstanding talent that we would seek to hire in future 'gig economy' trials. Phase 1 is a formal merit selection process.
 
-In Pase 2, we will be focused on applying what we have learned to confidential data. This phase will be strictly controlled and supervised.
+In Phase 2, we will be focused on applying what we have learned to confidential data. This phase will be strictly controlled and supervised.
 
 # How to win
 ## What are "teacher points" and how do I earn them?
