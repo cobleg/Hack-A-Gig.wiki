@@ -7,7 +7,7 @@ In Phase 1, we are seeking a few outcomes simultaneously:
 - Trying lots of alternative machine learning strategies over the course of six weeks.
 - Developing our skills as machine learning practitioners.
 - Encouraging collaboration and knowledge sharing.
-- Identifying the outstanding talent that we would seek to hire in future 'gig economy' trials.
+- Identifying the outstanding talent that we would seek to hire in future 'gig economy' trials. Phase 1 is a formal merit selection process.
 
 In Pase 2, we will be focused on applying what we have learned to confidential data. This phase will be strictly controlled and supervised.
 
