@@ -35,8 +35,8 @@ Addressing each challenge (https://github.com/cobleg/Power-Monitoring/wiki/To-do
 * Does the story make sense? (Yes/No)
 * Is it simple and based on verifiable evidence? (Yes/No)​
 ### Collaboration​
-* Good team player? ​
-* Willing to share knowledge?​
+* Good team player? ​(Yes/No)
+* Willing to share knowledge?​ (Yes/No)
 
 We are de-emphasising having the most accurate algorithm. We only need an algorithm that is accurate enough. That allows for more than one team to win. This is not a winner takes all competition.
 
