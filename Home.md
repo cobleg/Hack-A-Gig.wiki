@@ -5,8 +5,11 @@ This is where information about data and analysis methods is placed. Feel free t
 ## Vision
 Our overarching vision is to transform the electricity distribution industry through the application of contemporary and emerging analytical methods. Machine learning is a core technology that will lead to a continuously optimised electricity distribution system that minimises costs and maximises benefits to the community.
 
-## Objective
+## Objectives
 The objective of this project is to curate information about monitoring electricity consumption patterns using statistical and machine learning methods. A secondary objective is to facilitate collaboration between statisticians, computer scientists, data scientists.
+
+## Challenges
+
 
 # Useful information & links
 We're working with the [Perth Machine Learning Group](https://www.pmlg.org/projects).
