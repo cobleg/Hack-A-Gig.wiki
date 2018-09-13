@@ -87,14 +87,14 @@ We would discourage single participant entries. We want to facilitate collaborat
 ## How should we choose which problem(s) to solve?  
 If we accept your entry, solve one or both of the challenges to be eligible for the cash prize. The solar PV problem is a simpler problem aimed at encouraging broad participation across the PMLG membership. Teams that achieve both target outcomes would be ranked higher. Ranking could be important for future work with Western Power, depending on the engagement model we decide to go with in the future.
 
-## Is there a maximum number of teams that can be accepted?
-Yes, we are limiting the opportunity to four teams
+## Is there a maximum number of teams that can be accepted for eligibility for prizes?
+No. We anticipate registration of up to four teams. However, Western Power officials will determine which teams will be accepted. 
 
 ## What is the maximum size of each team?  
 No maximum size.
 
 ## Will WP provide the GPU compute?  
-Yes, each team is eligible for GPU credits from Amazon Web Service.
+Yes, we will distribute GPU vouchers from Amazon Web Service at our discretion. Credits will be given in the spirit of inclusiveness and reducing barriers to developing machine learning capability. Note that only officially registered teams will be eligible for GP vouchers.
 
 ## Will WP provide the PV images with proper labels?
 Yes.
