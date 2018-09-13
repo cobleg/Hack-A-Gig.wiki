@@ -1,5 +1,5 @@
 # Introduction
-The first phase of the project is to analyse the [Smart Meters in London dataset](https://www.kaggle.com/jeanmidev/smart-meters-in-london). 
+The first phase of the project is to analyse & create predictions for the [Smart Meters in London dataset](https://www.kaggle.com/jeanmidev/smart-meters-in-london). 
 
 # Objectives
 The objectives are to:
