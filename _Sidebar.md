@@ -7,7 +7,7 @@
 * [Rules](https://github.com/cobleg/Power-Monitoring/wiki/Rules-of-engagement)
 # Key steps
 * [Challenge 1 To Do List](https://github.com/cobleg/Power-Monitoring/wiki/Hack-A-Gig-Challenge-1:-Smart-Meters)
-* [Challenge 2 To Do List]()
+* [Challenge 2 To Do List]
 # Help
 * [FAQs](https://github.com/cobleg/Power-Monitoring/wiki/Hack-A-Gig-FAQs)
 * [Get help](https://github.com/cobleg/Power-Monitoring/wiki/Chat)
