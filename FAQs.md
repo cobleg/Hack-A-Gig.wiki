@@ -27,8 +27,8 @@ We are assessing both individuals and teams, with a heavy emphasis on the team. 
 
 Note that the cash prize will be awarded equally to team members across the winning teams. That is, the teams that satisfy all of the challenges in the smart meter problem.
 
-## What is the end goal (knowledge share/teaching or get the work done)?  
-We emphasise getting the work done in a collaborative, sharing process. The collaboration and getting the work done are not separable. There is a hard deadline of 19 October 2018.  
+## What is the end goal (knowledge share/teaching or getting the work done)?  
+Both, they are **_not_** mutually exclusive. We emphasise getting the work done in a collaborative, sharing process. Collaboration and getting the work done are not separable. There is a hard deadline of 25 October 2018.  
 
 ## What are the baseline criteria? E.g. loss function and/or accuracy or something else.  I think it is important these criteria are stated up front, so the members are informed.
 Addressing each challenge (https://github.com/cobleg/Power-Monitoring/wiki/To-do-list:-series-of-challenges) and satisfying the judging panel questions:
