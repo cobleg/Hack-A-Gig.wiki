@@ -15,7 +15,6 @@ In Phase 2, we will be focused on applying what we have learned to confidential 
 ## What are "teacher points" and how do I earn them?
 One of the key objectives is collaboration and transfer of knowledge. We will conduct a survey at the end of our trial as part of a debriefing process. In the survey questionnaire, I will ask people who identify themselves as beginners or novices to nominate the person that helped them overcome any difficulties during the coding process.
 
-## Communications
 # How do I get help?
 Send your questions via the Perth Machine Learning Group Slack channel (perthmlgroup). 
 
