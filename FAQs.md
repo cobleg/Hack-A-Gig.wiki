@@ -16,6 +16,12 @@ In Phase 2, we will be focused on applying what we have learned to confidential 
 1. Completion of either or both challenges
 2. Sign and submit the agreement accepting the terms and conditions of entry.
 
+## How to submit the signed agreement
+Several options:
+1. Attend one of the Briefing Opportunity events, print out and fill in the form and hand it in during one of the check-in sessions.
+2. Download, print-out, sign and hand in at a Perth Machine Learning Group meeting.
+3. Download, print-out, sign, scan and email the completed form to: grant.cobleneal@westernpower.com.au
+
 ## What are "teacher points" and how do I earn them?
 One of the key objectives is collaboration and transfer of knowledge. We will conduct a survey at the end of our trial as part of a debriefing process. In the survey questionnaire, I will ask people who identify themselves as beginners or novices to nominate the person that helped them overcome any difficulties during the coding process.
 
