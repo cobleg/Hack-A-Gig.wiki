@@ -3,8 +3,9 @@
 * [Challenge 1 Overview](https://github.com/cobleg/Power-Monitoring/wiki/Challenge-1-Data:-Smart-meters-in-London)
 * Challenge 2 Overview
 * [Registration](https://github.com/cobleg/Power-Monitoring/wiki/Hack-A-Gig-online-registration)
-# Rules
+# Governance
 * [Rules](https://github.com/cobleg/Power-Monitoring/wiki/Rules-of-engagement)
+* Terms & Conditions
 # Key steps
 * [Challenge 1 To Do List](https://github.com/cobleg/Power-Monitoring/wiki/Hack-A-Gig-Challenge-1:-Smart-Meters)
 * Challenge 2 To Do List
