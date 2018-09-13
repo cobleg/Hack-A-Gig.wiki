@@ -25,7 +25,7 @@ We are assessing both individuals and teams, with a heavy emphasis on the team. 
 * [Challenge 1 To Do List](https://github.com/cobleg/Power-Monitoring/wiki/Hack-A-Gig-Challenge-1:-Smart-Meters). It is necessary to complete each challenge for the team to be successful. The debrief will highlight the individuals that had the knowledge to actually deliver the solution. 
 * Challenge 2 To Do List
 
-Note that the cash prize will be awarded to the teams that satisfy all of the challenges in the smart meter problem.
+Note that the cash prize will be awarded equally to team members across the winning teams. That is, the teams that satisfy all of the challenges in the smart meter problem.
 
 ## What is the end goal (knowledge share/teaching or get the work done)?  
 We emphasise getting the work done in a collaborative, sharing process. The collaboration and getting the work done are not separable. There is a hard deadline of 19 October 2018.  
