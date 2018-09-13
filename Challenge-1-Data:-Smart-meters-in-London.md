@@ -13,7 +13,7 @@ Key research questions are:
 - The ratio of peak to average demand - known as load factor in the power industry.
 - Any trends evident - growth or contraction.
 - The degree of correlation across consumers.
-- How large is the ratio of noise to signal? That is, are the identified consumption patterns highly predictable?
+- How large is the ratio of the signal to noise? That is, are the identified consumption patterns highly predictable?
 
 # Approach
 There are many ways to achieve the stated objectives and answer the research questions. Some ideas are:
