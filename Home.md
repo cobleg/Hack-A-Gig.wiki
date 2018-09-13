@@ -11,5 +11,7 @@ The objective of this project is to curate information about monitoring electric
 ## Challenges
 Challenge 1: Derive insight from smart meter data. Use this insight to generate a seven day ahead forecast for each consumer. Provide advice to consumers on why their demand for electricity varies over the forecast week.
 
-Challenge 2: Automatically identify which buildings have installed solar photovoltaic electricity generation systems from aerial photographs. Count the number of solar panels for buildings identified as having solar photovoltaic electricity generation systems.
+Challenge 2: 
+Part A: Automatically identify which buildings have installed solar photovoltaic electricity generation systems from aerial photographs. 
+Part B: Count the number of solar panels for buildings identified as having solar photovoltaic electricity generation systems.
 
