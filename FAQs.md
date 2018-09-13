@@ -11,6 +11,12 @@ In Phase 1, we are seeking a few outcomes simultaneously:
 
 In Phase 2, we will be focused on applying what we have learned to confidential data. This phase will be strictly controlled and supervised.
 
+# Eligibility for prizes
+* Be a member of one of the winning teams
+* Winning teams are limited to registered teams
+* Only teams that have submitted their signed entry form can be registered.
+* Western Power reserves the right to refuse entry. Western Power is focused on encouraging teams located in Western Australia. However, we encourage anybody to participate and 'have a go'.
+
 # How to win
 ## Eligibility for the prize
 1. Completion of either or both challenges
@@ -47,7 +53,7 @@ Addressing each challenge (https://github.com/cobleg/Power-Monitoring/wiki/To-do
 ### Narrative
 * Does the story make sense? (Yes/No)
 * Is it simple and based on verifiable evidence? (Yes/No)
-### Collaboration​
+### Collaboration
 * Good team player? ​(Yes/No)
 * Willing to share knowledge?​ (Yes/No)
 
@@ -79,7 +85,10 @@ Yes, there could be multiple winning teams.
 We would discourage single participant entries. We want to facilitate collaboration and knowledge sharing, hence the award to a team of at least two participants. One of the underlying objectives is to develop a large pool of machine learning experts as we run these projects.
 
 ## How should we choose which problem(s) to solve?  
-Solve the smart meter problem and be eligible for the cash prize. The solar PV problem is a simpler problem aimed at encouraging broad participation across the PMLG membership. Teams that achieve both target outcomes would be ranked higher. Ranking could be important for future work with Western Power, depending on the engagement model we decide to go with in the future.
+If we accept your entry, solve one or both of the challenges to be eligible for the cash prize. The solar PV problem is a simpler problem aimed at encouraging broad participation across the PMLG membership. Teams that achieve both target outcomes would be ranked higher. Ranking could be important for future work with Western Power, depending on the engagement model we decide to go with in the future.
+
+## Is there a maximum number of teams that can be accepted?
+Yes, we are limiting the opportunity to four teams
 
 ## What is the maximum size of each team?  
 No maximum size.
