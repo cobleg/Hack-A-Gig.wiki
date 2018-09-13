@@ -19,14 +19,4 @@ The deliverables are:
 * Western Power employees are not eligible for the cash prize and will instead be rewarded with LiveWires points.
 
 # Hack-A-Gig timeline
-![](https://westernpowerwa-my.sharepoint.com/:i:/g/personal/grant_cobleneal_westernpower_com_au/ER1grxvCH1RPnyQvpwPjxgEBz2r6yrYOZKZ0_SnShJvniQ?e=GnBKDU)
-
-Hack-A-Gig timeline
-|Week|Key date|Date|Who|Where|What
----------------------------------
-|0|Launch Opportunity 1|19/09/2018|Grant, Peter, Bevan|Western Power (363 Wellington Street, Perth, WA at 11AM)|Western Power presentation and room booking to invite and communicate to |our PMLG the project and key outcomes and deliverables.|
-|Launch Opportunity 2|20/09/2018|Grant, Peter, Bevan|PMLG event at Tankstream (7PM)|Attend for immediate follow up and offer those who have not been able to attend launch with info.|
-|1|Check-in 1|27/09/2018|Grant, Peter, Bevan|PMLG event at Tankstream (7PM)|Western Power people will be available to help answer queries, sort out problems and hear from you about progress to date.|
-|3|Check-in 2|11/10/2018|Grant, Peter, Bevan|PMLG event at Tankstream (7PM)|As above|
-|5|Submission|25/10/2018|Grant, Bevan|PMLG event at Tankstream (7PM)|Alternative venues and locations provided on request. Present/demonstrate your narrative (such that an educated |Layperson can understand your explanation).|
-|6|Evaluation/Winners and awares|31/10/2018|Grant, Bevan|PMLG event at Tankstream (7PM)|Announce the winners, explain why they won and celebrate.|
+.
