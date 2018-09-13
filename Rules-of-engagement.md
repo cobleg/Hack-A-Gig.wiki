@@ -20,3 +20,16 @@ The deliverables are:
 
 # Hack-A-Gig timeline
 [View the timeline here](https://westernpowerwa-my.sharepoint.com/:i:/g/personal/grant_cobleneal_westernpower_com_au/ER1grxvCH1RPnyQvpwPjxgEBz2r6yrYOZKZ0_SnShJvniQ?e=fzvKEE).
+
+## Key dates
+Briefing Opportunity 1: 19 September 2018 at 11 AM; venue: Western Power head office, 363 Wellington Street, Perth, Western Australia.
+
+Briefing Opportunity 2: 20 September 2018 at 6 PM; venue: Tankstream Labs Level 2, 11 Mounts Bay Road, Perth, WA 6000. Note: Briefing will occur during the Perth Machine Learning meeting. Be in the lobby by 6 PM to be guided to the meeting room.
+
+Check-in 1: 27 September 2018 at 7 PM; venue: Tankstream Labs Level 2, 11 Mounts Bay Road, Perth, WA 6000. Note: Check-in during the Perth Machine Learning meet-up. Be in the lobby by 6 PM to be guided to the meeting room.
+
+Check-in 2: 11 October 2018 at 7 PM; venue: Tankstream Labs Level 2, 11 Mounts Bay Road, Perth, WA 6000. Note: Check-in during the Perth Machine Learning meet-up. Be in the lobby by 6 PM to be guided to the meeting room.
+
+Submission: 25 October 2018 at 7 PM; venue: Tankstream Labs Level 2, 11 Mounts Bay Road, Perth, WA 6000.
+
+Winners & Awards: 31 October 2018 at 6 PM; venue: Tankstream Labs Level 2, 11 Mounts Bay Road, Perth, WA 6000. 
