@@ -19,4 +19,4 @@ The deliverables are:
 * Western Power employees are not eligible for the cash prize and will instead be rewarded with LiveWires points.
 
 # Hack-A-Gig timeline
-.
+[View the timeline here](https://westernpowerwa-my.sharepoint.com/:i:/g/personal/grant_cobleneal_westernpower_com_au/ER1grxvCH1RPnyQvpwPjxgEBz2r6yrYOZKZ0_SnShJvniQ?e=fzvKEE).
