@@ -15,6 +15,11 @@ In Phase 2, we will be focused on applying what we have learned to confidential 
 ## What are "teacher points" and how do I earn them?
 One of the key objectives is collaboration and transfer of knowledge. We will conduct a survey at the end of our trial as part of a debriefing process. In the survey questionnaire, I will ask people who identify themselves as beginners or novices to nominate the person that helped them overcome any difficulties during the coding process.
 
+## Communications
+# How do I get help?
+Send your questions via the Perth Machine Learning Group Slack channel (perthmlgroup). 
+
+
 ## Evaluation scorecard
 ### Are you accessing the team or an individual? 
 We are assessing both individuals and teams, with a heavy emphasis on the team. The core challenges to complete are listed here:  https://github.com/cobleg/Power-Monitoring/wiki/To-do-list:-series-of-challenges. It is necessary to complete each challenge for the team to be successful. The debrief will highlight the individuals that had the knowledge to actually deliver the solution. 
@@ -74,4 +79,11 @@ Yes, each team is eligible for GPU credits from Amazon Web Service.
 
 ## Will WP provide the PV images with proper labels?
 Yes.
+
+## Useful information & links
+We're working with the [Perth Machine Learning Group](https://www.pmlg.org/projects).
+
+We recommend the [Fast.AI course](http://course.fast.ai/index.html) for learning about Deep Learning methods. Also, check out Dr Jason Brownlee's excellent books and other materials on machine learning topics at [this site](https://machinelearningmastery.com).
+
+
 
