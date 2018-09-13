@@ -20,7 +20,7 @@ One of the key objectives is collaboration and transfer of knowledge. We will co
 Send your questions via the Perth Machine Learning Group Slack channel (perthmlgroup). 
 
 ## Evaluation scorecard
-### Are you accessing the team or an individual? 
+### Are you assessing the team or an individual? 
 We are assessing both individuals and teams, with a heavy emphasis on the team. The core challenges to complete are listed here:  https://github.com/cobleg/Power-Monitoring/wiki/Hack-A-Gig-Challenge-1:-Smart-Meters. It is necessary to complete each challenge for the team to be successful. The debrief will highlight the individuals that had the knowledge to actually deliver the solution. 
 
 Note that the cash prize will be awarded to the teams that satisfy all of the challenges in the smart meter problem.
