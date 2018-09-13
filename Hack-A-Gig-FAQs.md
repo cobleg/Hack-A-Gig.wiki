@@ -19,7 +19,6 @@ One of the key objectives is collaboration and transfer of knowledge. We will co
 # How do I get help?
 Send your questions via the Perth Machine Learning Group Slack channel (perthmlgroup). 
 
-
 ## Evaluation scorecard
 ### Are you accessing the team or an individual? 
 We are assessing both individuals and teams, with a heavy emphasis on the team. The core challenges to complete are listed here:  https://github.com/cobleg/Power-Monitoring/wiki/To-do-list:-series-of-challenges. It is necessary to complete each challenge for the team to be successful. The debrief will highlight the individuals that had the knowledge to actually deliver the solution. 
@@ -29,7 +28,7 @@ Note that the cash prize will be awarded to the teams that satisfy all of the ch
 ## What is the end goal (knowledge share/teaching or get the work done)?  
 We emphasise getting the work done in a collaborative, sharing process. The collaboration and getting the work done are not separable. There is a hard deadline of 19 October 2018.  
 
-## What are the baseline criteria? E.g. loss function and/or accuracy or something else.  I think it is important these criteria are stated upfront, so the members are informed.
+## What are the baseline criteria? E.g. loss function and/or accuracy or something else.  I think it is important these criteria are stated up front, so the members are informed.
 Addressing each challenge (https://github.com/cobleg/Power-Monitoring/wiki/To-do-list:-series-of-challenges) and satisfying the judging panel questions:
 
 ### Design
@@ -38,7 +37,7 @@ Addressing each challenge (https://github.com/cobleg/Power-Monitoring/wiki/To-do
 * Is it flexible? (Yes/No)
 ### Narrative
 * Does the story make sense? (Yes/No)
-* Is it simple and based on verifiable evidence? (Yes/No)​
+* Is it simple and based on verifiable evidence? (Yes/No)
 ### Collaboration​
 * Good team player? ​(Yes/No)
 * Willing to share knowledge?​ (Yes/No)
@@ -47,9 +46,8 @@ We are de-emphasising having the most accurate algorithm. We only need an algori
 
 # Data
 ## Where is the data?
-Solar PV data is here: https://github.com/bevancole/WP_PV_Image_Analysis/wiki
-
-Smart meter data is here: https://www.kaggle.com/jeanmidev/smart-meters-in-london
+Challenge 1 (Smart meters): https://www.kaggle.com/jeanmidev/smart-meters-in-london
+Challenge 2 (Aerial images of buildings): https://github.com/bevancole/WP_PV_Image_Analysis/wiki
 
 # Other matters
 ## Intellectual Property
