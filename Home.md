@@ -1,6 +1,6 @@
 Welcome to the Western Power Hack-A-Gig wiki! 
 # Introduction
-This is where information about data and analysis methods is placed. Feel free to contribute any relevant information.
+This is where you will find information relating to the Western Power Hack-A-Gig machine learning challenges.
 
 ## Vision
 Our overarching vision is to transform the electricity distribution industry through the application of contemporary and emerging analytical methods. Machine learning is a core technology that will lead to a continuously optimised electricity distribution system that minimises costs and maximises benefits to the community.
