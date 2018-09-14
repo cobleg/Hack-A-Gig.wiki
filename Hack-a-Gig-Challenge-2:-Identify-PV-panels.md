@@ -1,7 +1,7 @@
 ### *** Images for this challenge are going through final review (14/9).  Check back in the next few days.  ***
 
 # Introduction
-The objective of this challenge is to define a model that can accurately predict whether a land parcel has PV (Photovoltaic) panels installed or not.  Examples of the images can be seen in the [images](https://github.com/bevancole/WP_PV_Image_Analysis/tree/master/images) folder.
+The objective of this challenge is to define a model that can accurately predict whether a land parcel has PV (Photovoltaic) panels installed or not.  Examples of the images can be seen in the [PV example images](https://github.com/cobleg/Power-Monitoring/tree/master/PV_Image_examples) folder.
 
 While Western Power has already used a model to help identify PV systems that were not in our records, improving this model may identify more systems that were previously missed.  In addition, we have a number of business problems in the pipeline that may benefit from image analysis. 
 
