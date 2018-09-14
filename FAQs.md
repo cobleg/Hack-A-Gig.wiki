@@ -72,7 +72,7 @@ Send your questions via the Perth Machine Learning Group Slack channel (perthmlg
 
 # Other matters
 ## Intellectual Property
-what do you mean by "hand over of code"? Do you mean WP keep all the intellectual property by participants   In most of the hackathons the intellectual property developed during a hackathon belongs to the developers.  
+What do you mean by "hand over of code"? Do you mean WP keep all the intellectual property by participants.  In most of the hackathons the intellectual property developed during a hackathon belongs to the developers.  
 
 First, we are not pursuing cutting-edge development. That's not necessary for our needs. Our main objective is learning how to apply machine learning to solve business problems. We are just asking for your help in developing a good process and guidance on which methods are best for a given business problem.
 
