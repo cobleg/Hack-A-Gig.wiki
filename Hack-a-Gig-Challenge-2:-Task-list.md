@@ -28,20 +28,21 @@ All the PV images have been named with metadata included to assist with part B o
 * 20 :  This is the estimated number of panels installed on the land parcel.  It is important to understand that PV panels have become more efficient over time, so the estimate of panels is based on the installed size (3500), divided by the estimated generation capacity of each panel.  For the purposes of this estimate, the generation capacities used range from 200w (2010 installed) through to 280w (installed 2018).
 * 09062011 : This is the date that the PV system was installed, as defined in Western Power's systems (09062011 = 9th of June 2011).
 
-
+NB:  Western Power has not been able to assess the accuracy of this labeling approach, but from a sample review, the information is generally in the right order of magnitude. 
 
 ## Prepare the Data
 To avoid developing a model that over fits on the training data, we recommend that you split the data into a training and validation set, as described in fast.ai.
 ## Develop candidate models
-* Develop models 
+* Develop models to predict either or both of these challenges
 Create a list of candidate predictive algorithms
 * Apply algorithms in test harness.
 ## Assess performance
-* Select and define the appropriate loss functions
+* We expect the PV identification (part A) will achieve results in the high 90% accuracy of prediction on a hold out sample.
+* The PV sizing accuracy is less well defined, and we encourage creative approaches to presenting solutions to this problem, ranging from models (ideal), but might also include an overview of the proposed approach.
+
 ## Make a recommendation
-* Write a short summary outlining the reasons for recommending a particular algorithm in terms of: ease of application; accuracy; ability to audit the model; reliability; and degree of insight the model generates.
-
-
+* Write a short summary outlining the reasons for recommending a particular algorithm in terms of: ease of application and accuracy.
 * Post the code on Github and provide a link to Bevan Cole and Grant Cobel-Neal 
+
 
 
