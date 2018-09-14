@@ -1,4 +1,4 @@
-Welcome to the Power-Monitoring wiki! 
+Welcome to the Western Power Hack-A-Gig wiki! 
 # Introduction
 This is where information about data and analysis methods is placed. Feel free to contribute any relevant information.
 
