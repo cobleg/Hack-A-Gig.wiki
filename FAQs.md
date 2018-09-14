@@ -100,7 +100,8 @@ No maximum size.
 Yes, we will distribute GPU vouchers from Amazon Web Service at our discretion. Credits will be given in the spirit of inclusiveness and reducing barriers to developing machine learning capability. Note that only officially registered teams will be eligible for GP vouchers.
 
 ## Will WP provide the PV images with proper labels?
-Yes.
+Yes. As described in [Challenge 2 To Do List](https://github.com/cobleg/Power-Monitoring/wiki/Hack-a-Gig-Challenge-2:-Task-list) we have provided a large number of images for training models, and have explained the level of labeling accuracy.  As with all real world problems accurate labeling is always a challenge, so we do expect that participants will find some incorrectly labelled images. 
+
 
 ## Useful information & links
 We're working with the [Perth Machine Learning Group](https://www.pmlg.org/projects).
