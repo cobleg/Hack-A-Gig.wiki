@@ -1,7 +1,7 @@
 # Background
 * [Home](https://github.com/cobleg/Power-Monitoring/wiki)
 * [Challenge 1 Overview](https://github.com/cobleg/Power-Monitoring/wiki/Challenge-1-Data:-Smart-meters-in-London)
-* Challenge 2 Overview
+* [Challenge 2 Overview](https://github.com/cobleg/Power-Monitoring/wiki/Hack-a-Gig-Challenge-2:-Identify-PV-panels)
 * [Registration](https://github.com/cobleg/Power-Monitoring/wiki/Hack-A-Gig-online-registration)
 # Governance
 * [Rules](https://github.com/cobleg/Power-Monitoring/wiki/Rules-of-engagement)
