@@ -44,7 +44,7 @@ To avoid developing a model that over fits on the training data, we recommend th
 ## Make a recommendation
 * Write a short summary outlining the reasons for recommending a particular algorithm in terms of: ease of application and accuracy.
 
-# Submit your model
+## Submit your model
 Submissions should include the following:
 * An overview of the approach used and components of your solution.
 * Weights file for trained models.
