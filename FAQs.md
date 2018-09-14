@@ -33,7 +33,8 @@ We are assessing both individuals and teams, with a heavy emphasis on the team. 
 
 Note that the cash prize will be awarded equally to team members across the winning teams. That is, the teams that satisfy all of the challenges in the smart meter problem.
 
-BC alternative suggestion:  We want to encourage more advanced practitioners to team up with beginners that are keen to learn, but ensure that we reward contributors fairly.  To this end, we will be asking each team member to nominate themselves as:
+# BC alternative suggestion
+We want to encourage more advanced practitioners to team up with beginners that are keen to learn, but ensure that we reward contributors fairly.  To this end, we will be asking each team member to nominate themselves as:
 1. Beginner (not eligible for prize money), but learning from a more advanced user
 2. Experienced (eligible for prize money)
 
