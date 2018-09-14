@@ -22,7 +22,12 @@ Images in the following ranges have reviewed, but not to the same degree, so the
 NB:  If you do identify incorrectly labelled data, please provide a list to the organisers, so the errors can be corrected. 
 
 ## Explore the data: PV sizing
-All the PV images 
+All the PV images have been named with metadata included to assist with part B of this challenge.  For example, one image name in "000012 3500 20 09062011_cropped.jpg", and this describes the contents of the images as follows:
+* 000012 : Image 12 in the set (every image has a unique number).
+* 3500 : This is the size of the installed PV system (watts), as defined in Western Power's systems (3500w = 3.5kW system).
+* 20 :  This is the estimated number of panels installed on the land parcel.  It is important to understand that PV panels have become more efficient over time, so the estimate of panels is based on the installed size (3500), divided by the estimated generation capacity of each panel.  For the purposes of this estimate, the generation capacities used range from 200w (2010 installed) through to 280w (installed 2018).
+* 09062011 : This is the date that the PV system was installed, as defined in Western Power's systems (09062011 = 9th of June 2011).
+
 
 
 ## Prepare the Data
