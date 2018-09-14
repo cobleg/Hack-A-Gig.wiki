@@ -11,16 +11,9 @@ In Phase 1, we are seeking a few outcomes simultaneously:
 
 In Phase 2, we will be focused on applying what we have learned to confidential data. This phase will be strictly controlled and supervised.
 
-# Eligibility for prizes
-* Be a member of one of the winning teams
-* Winning teams are limited to registered teams
-* Only teams that have submitted their signed entry form can be registered.
-* Western Power reserves the right to refuse entry. Western Power is focused on encouraging teams located in Western Australia. However, we encourage anybody to participate and 'have a go'.
-
 # How to win
 ## Eligibility for the prize
-1. Completion of either or both challenges
-2. Sign and submit the agreement accepting the terms and conditions of entry.
+Please refer to the terms and conditions.
 
 ## How to submit the signed agreement
 Several options:
