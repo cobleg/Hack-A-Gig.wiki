@@ -11,7 +11,7 @@ This section provides a list of tasks to deliver a predictive algorithms that ac
 ## Explore the data: "PV" vs "Not PV" 
 Explore the images provided in both the "PV" and "Not_PV" folders to gain an understanding of the variation that exists in the images.  You will see that the images vary considerably in size and style of land parcel, ranging from residential through to industrial (larger) and finally to large land parcels (e.g. farms and schools) where the PV system might only be visible in a small portion of the image.
 
-Include in the data download is approximately 6000 images with "PV" systems installed, and 9000 images with "No PV" system installed. While the data labels have been heavily scrutinised, there is a higher confidence in the labels on the lower numbered images. These include:
+Included in the data download is approximately 6000 images with "PV" systems installed, and 9000 images with "No PV" system installed. While the data labels have been heavily scrutinised, there is a higher confidence in the labels on the lower numbered images. These include:
 * PV images in the range 000001 --> 019999 (~1600 images)
 * Not PV images in the range 100001 --> 119999 (~2000 images)
 
@@ -19,7 +19,7 @@ Images in the following ranges have reviewed, but not to the same degree, so the
 * PV images above 020000 --> (~8000 images)
 * Not PV images above 120000 --> (~4000 images)
 
-NB:  If you do identify incorrectly labelled data, please provide a list to the organisers, so the errors can be corrected. 
+NB:  If you do identify incorrectly labelled data, please provide a list to the organisers, so the errors can be corrected.  Contributions to cleaning the data will also be recognised. 
 
 ## Explore the data: PV sizing
 All the PV images have been named with metadata included to assist with part B of this challenge.  For example, one image name in "000012 3500 20 09062011_cropped.jpg", and this describes the contents of the images as follows:
@@ -36,12 +36,18 @@ To avoid developing a model that over fits on the training data, we recommend th
 * Develop and train models to predict either or both of these challenges.
 * Create a test harness to score the model against the hold out sample.
 ## Assess performance
-* We expect the PV identification (part A) will achieve results in the high 90% accuracy of prediction on a hold out sample. To assist in understanding how the model is progressing, we encourage participants to register there progressive results in the informal public leader board spreadsheet (See ).   this should include team name, hold-out sample size and prediction accuracy on the hold-out sample.
-* The PV sizing accuracy (part B) is less well defined, and we encourage creative approaches to presenting solutions to this problem, ranging from models (ideal), but might also include an overview of the proposed approach.
+* We expect the PV identification (part A) will achieve results in the high 90% accuracy of prediction on a hold out sample. To assist in understanding how the model is progressing, we encourage participants to register there progressive results in the informal public leader board spreadsheet (See the Part A sheet in the [public leader board](https://westernpowerwa-my.sharepoint.com/:x:/g/personal/grant_cobleneal_westernpower_com_au/EZbkgZEcpMVJixsOH8UXbrIBdW9q2phtKOUhKYURhvUTGg?e=oFa118)).   This should include team name, hold-out sample size and prediction accuracy on the hold-out sample.
+* The PV sizing accuracy (part B) is less well defined, and we encourage creative approaches to presenting solutions to this problem, ranging from models (ideal), but might also include an overview of the proposed approach.  If you are able to develop a model, we recommend using Root Mean Squared Error (RMSE) on the panel count to assess accuracy.  again, results can be posted on the informal public leader board (See the Part B sheet in the [public leader board](https://westernpowerwa-my.sharepoint.com/:x:/g/personal/grant_cobleneal_westernpower_com_au/EZbkgZEcpMVJixsOH8UXbrIBdW9q2phtKOUhKYURhvUTGg?e=oFa118)). 
 
 ## Make a recommendation
 * Write a short summary outlining the reasons for recommending a particular algorithm in terms of: ease of application and accuracy.
-* Post the code on Github and provide a link to Bevan Cole and Grant Cobel-Neal 
 
+# Submit your model
+Submissions should include the following:
+* An overview of the approach used and components of your soltuion
+* Weights file for trained models
+* Source code used to train the model, including instructions to allow Western Power to rerun the training if required
+* Source code for scoring/assessing the model on test data held out by Western Power.
+* Provide access for Bevan Cole and Grant Coble-Neal
 
 
