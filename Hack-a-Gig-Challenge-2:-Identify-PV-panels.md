@@ -14,4 +14,4 @@ This challenge can use any methods to arrive at a good result, but for the Fast.
 * Part B: Provide an algorithm, or approach, that can be used to determine the size of the installed PV system.  For example, a house may have 24 panels, while a industrial complex might have 300 panels.  
 
 # Task List
-Please review the [Challenge 2 task list](https://github.com/cobleg/Power-Monitoring/wiki/Hack-a-Gig-Challenge-2:-Task-list) for more details about the tasks required to complete this challenge, and access to the data.
+Please review the [Challenge 2 todo list](https://github.com/cobleg/Power-Monitoring/wiki/Hack-a-Gig-Challenge-2:-Task-list) for more details about the tasks required to complete this challenge, and access to the data.
