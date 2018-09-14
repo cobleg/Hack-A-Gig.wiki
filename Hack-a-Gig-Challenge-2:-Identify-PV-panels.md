@@ -1,5 +1,3 @@
-Welcome to the Western Power "PV Image Analysis" challenge
-
 ### *** Images for this challenge are going through final review (14/9).  Check back in the next few days.  ***
 
 # Introduction
