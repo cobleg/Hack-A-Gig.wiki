@@ -88,7 +88,7 @@ We would discourage single participant entries. We want to facilitate collaborat
 If we accept your entry, solve one or both of the challenges to be eligible for the cash prize. The solar PV problem is a simpler problem aimed at encouraging broad participation across the PMLG membership. Teams that achieve both target outcomes would be ranked higher. Ranking could be important for future work with Western Power, depending on the engagement model we decide to go with in the future.
 
 ## Is there a maximum number of teams that can be accepted for eligibility for prizes?
-No. We anticipate registration of up to four teams. However, Western Power officials will determine which teams will be accepted. 
+No. 
 
 ## What is the maximum size of each team?  
 No maximum size.
