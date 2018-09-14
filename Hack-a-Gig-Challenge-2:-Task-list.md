@@ -1,7 +1,7 @@
 # Introduction
 This section provides a list of tasks to deliver a predictive algorithms that accurately forecast:
-* whether a land parcel has a PV system installed
-* the size of an identified PV system
+* Part A: Whether a land parcel has a PV system installed
+* Part B: The size of an identified PV system
 
 # Task list
 ## Download data
@@ -33,12 +33,11 @@ NB:  Western Power has not been able to assess the accuracy of this labeling app
 ## Prepare the Data
 To avoid developing a model that over fits on the training data, we recommend that you split the data into a training and validation set, as described in fast.ai.
 ## Develop candidate models
-* Develop models to predict either or both of these challenges
-Create a list of candidate predictive algorithms
-* Apply algorithms in test harness.
+* Develop and train models to predict either or both of these challenges.
+* Create a test harness to score the model against the hold out sample.
 ## Assess performance
-* We expect the PV identification (part A) will achieve results in the high 90% accuracy of prediction on a hold out sample.
-* The PV sizing accuracy is less well defined, and we encourage creative approaches to presenting solutions to this problem, ranging from models (ideal), but might also include an overview of the proposed approach.
+* We expect the PV identification (part A) will achieve results in the high 90% accuracy of prediction on a hold out sample. To assist in understanding how the model is progressing, we encourage participants to register there progressive results in the informal public leader board spreadsheet (See ).   this should include team name, hold-out sample size and prediction accuracy on the hold-out sample.
+* The PV sizing accuracy (part B) is less well defined, and we encourage creative approaches to presenting solutions to this problem, ranging from models (ideal), but might also include an overview of the proposed approach.
 
 ## Make a recommendation
 * Write a short summary outlining the reasons for recommending a particular algorithm in terms of: ease of application and accuracy.
