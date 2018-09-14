@@ -19,7 +19,9 @@ Images in the following ranges have reviewed, but not to the same degree, so the
 * PV images above 020000 --> (~8000 images)
 * Not PV images above 120000 --> (~4000 images)
 
-NB:  If you do identify incorrectly labelled data, please provide a list to the organisers, so the errors can be corrected.  Contributions to cleaning the data will also be recognised. 
+NB:  If you do identify incorrectly labelled data, please provide a list to the organisers, so the errors can be corrected.  Contributions to cleaning the data will also be recognised.
+
+Western Power has withheld a percentage of the labelled data so this can be used for assessing accuracy of submitted models.
 
 ## Explore the data: PV sizing
 All the PV images have been named with metadata included to assist with part B of this challenge.  For example, one image name in "000012 3500 20 09062011_cropped.jpg", and this describes the contents of the images as follows:
@@ -44,10 +46,14 @@ To avoid developing a model that over fits on the training data, we recommend th
 
 # Submit your model
 Submissions should include the following:
-* An overview of the approach used and components of your soltuion
-* Weights file for trained models
+* An overview of the approach used and components of your solution.
+* Weights file for trained models.
 * Source code used to train the model, including instructions to allow Western Power to rerun the training if required
-* Source code for scoring/assessing the model on test data held out by Western Power.
-* Provide access for Bevan Cole and Grant Coble-Neal
+* Source code for scoring/assessing the model on test data held out by Western Power (i.e. not publicly released).  This prediction accuracy will provide the final score for your submission.
+* Provide access for Bevan Cole and Grant Coble-Neal.
 
-
+# Awarding prizes
+The following elements will be considered in awarding prizes for Challenge 2:
+* Model prediction accuracy on the Western Power hold out data
+* More points will be awarded for completing Part B (PV sizing)
+* The information provided in support of your model:  What you tried that failed.  What techniques worked best, etc
