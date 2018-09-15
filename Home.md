@@ -14,5 +14,6 @@ Derive insight from smart meter data. Use this insight to generate a seven day a
 
 ### Challenge 2 
 Part A: Automatically identify which buildings have installed solar photovoltaic electricity generation systems from aerial photographs. 
+
 Part B: Count the number of solar panels for buildings identified as having solar photovoltaic electricity generation systems.
 
