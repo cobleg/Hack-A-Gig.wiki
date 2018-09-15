@@ -11,6 +11,13 @@ This section provides a list of tasks to deliver a predictive algorithms that ac
 ## Explore the data: "PV" vs "Not PV" 
 Explore the images provided in both the "PV" and "Not_PV" folders to gain an understanding of the variation that exists in the images.  You will see that the images vary considerably in size and style of land parcel, ranging from residential through to industrial (larger) and finally to large land parcels (e.g. farms and schools) where the PV system might only be visible in a small portion of the image.
 
+While the images have been extracted based on the parcel boundaries, there may be cases where there appears to be multiple dwellings on the one land parcel.  This can occur with strata titles, for example.
+
+Files in the two folders are named slightly differently, with the first part of each file name providing a unique image number (e.g. 000001 and 100001 as shown below).  All the "PV" images are less than 100,000, and all the "Not_PV" images are greater than 100,000.  Example file names include:
+* PV files names -> "000001     5000       28   17012011_cropped.jpg"  (described in more detail below)
+* Not_PV file names -> "100001_cropped.jpg"
+
+
 Included in the data download is approximately 6000 images with "PV" systems installed, and 9000 images with "No PV" system installed. While the data labels have been heavily scrutinised, there is a higher confidence in the labels on the lower numbered images. These include:
 * PV images in the range 000001 --> 019999 (~1600 images)
 * Not PV images in the range 100001 --> 119999 (~2000 images)
@@ -29,6 +36,7 @@ All the PV images have been named with metadata included to assist with part B o
 * 3500 : This is the size of the installed PV system (watts), as defined in Western Power's systems (3500w = 3.5kW system).
 * 20 :  This is the estimated number of panels installed on the land parcel.  It is important to understand that PV panels have become more efficient over time, so the estimate of panels is based on the installed size (e.g. 3500), divided by the estimated generation capacity of each panel.  For the purposes of this estimate, the generation capacities used range from 160w (installed before 2011) through to 320w (installed in 2018), using a performance increment of 20w per year.  We have also rounded the calculated panel count to the nearest 2, as systems are generally installed with an even number of panels.
 * 09062011 : This is the date that the PV system was installed, as defined in Western Power's systems (09062011 = 9th of June 2011).
+* cropped : Indicates that the image outside the selected land parcel has been masked out (white).  Please note that  
 
 NB:  Western Power has not been able to assess the accuracy of this labeling approach, but from a sample review, the information is generally in the right order of magnitude. 
 
