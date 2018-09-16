@@ -46,8 +46,8 @@ To avoid developing a model that over fits on the training data, we recommend th
 * Develop and train models to predict either or both of these challenges.
 * Create a test harness to score the model against the hold out sample.
 ## Assess performance
-* We expect the PV identification (part A) will achieve results in the high 90% accuracy of prediction on a hold out sample. To assist in understanding how the model is progressing, we encourage participants to register there progressive results in the informal public leader board spreadsheet (See the Part A sheet in the [public leader board](https://westernpowerwa-my.sharepoint.com/:x:/g/personal/grant_cobleneal_westernpower_com_au/EZbkgZEcpMVJixsOH8UXbrIBdW9q2phtKOUhKYURhvUTGg?e=oFa118)).   This should include team name, hold-out sample size and prediction accuracy on the hold-out sample.
-* The PV sizing accuracy (part B) is less well defined, and we encourage creative approaches to presenting solutions to this problem, ranging from models (ideal), but might also include an overview of the proposed approach.  If you are able to develop a model, we recommend using Root Mean Squared Error (RMSE) on the panel count to assess accuracy.  again, results can be posted on the informal public leader board (See the Part B sheet in the [public leader board](https://westernpowerwa-my.sharepoint.com/:x:/g/personal/grant_cobleneal_westernpower_com_au/EZbkgZEcpMVJixsOH8UXbrIBdW9q2phtKOUhKYURhvUTGg?e=oFa118)). 
+* We expect the PV identification (part A) will achieve results in the high 90% accuracy of prediction on a hold out sample. To assist in understanding how the model is progressing, we encourage participants to register their progressive results in the informal public leader board spreadsheet (See the Part A sheet in the [public leader board](https://westernpowerwa-my.sharepoint.com/:x:/g/personal/grant_cobleneal_westernpower_com_au/EZbkgZEcpMVJixsOH8UXbrIBdW9q2phtKOUhKYURhvUTGg?e=oFa118)).   This should include team name, hold-out sample size and prediction accuracy on the hold-out sample.
+* The PV sizing accuracy (Part B) is less well defined, and we encourage creative approaches to presenting solutions to this problem, ranging from models (ideal), but might also include an overview of the proposed approach.  If you are able to develop a model, we recommend using Root Mean Squared Error (RMSE) on the panel count to assess accuracy.  Again, results can be posted on the informal public leader board (See the Part B sheet in the [public leader board](https://westernpowerwa-my.sharepoint.com/:x:/g/personal/grant_cobleneal_westernpower_com_au/EZbkgZEcpMVJixsOH8UXbrIBdW9q2phtKOUhKYURhvUTGg?e=oFa118)). 
 
 ## Make a recommendation
 * Write a short summary outlining the reasons for recommending a particular algorithm in terms of: ease of application and accuracy.
@@ -56,7 +56,7 @@ To avoid developing a model that over fits on the training data, we recommend th
 Submissions should include the following:
 * An overview of the approach used and components of your solution.
 * Weights file for trained models.
-* Source code used to train the model, including instructions to allow Western Power to rerun the training if required
+* Source code used to train the model, including instructions to allow Western Power to re-run the training if required
 * Source code for scoring/assessing the model on test data held out by Western Power (i.e. not publicly released).  This prediction accuracy will provide the final score for your submission.
 * Provide access for Bevan Cole and Grant Coble-Neal.
 
@@ -64,4 +64,4 @@ Submissions should include the following:
 The following elements will be considered in awarding prizes for Challenge 2:
 * Model prediction accuracy on the Western Power hold out data
 * More points will be awarded for completing Part B (PV sizing)
-* The information provided in support of your model:  What you tried that failed.  What techniques worked best, etc
+* The information provided in support of your model:  What you tried that failed.  What techniques worked best, etc.
