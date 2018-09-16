@@ -72,11 +72,7 @@ Send your questions via the Perth Machine Learning Group Slack channel (perthmlg
 
 # Other matters
 ## Intellectual Property
-What do you mean by "hand over of code"? Do you mean WP keep all the intellectual property by participants.  In most of the hackathons the intellectual property developed during a hackathon belongs to the developers.  
-
-First, we are not pursuing cutting-edge development. That's not necessary for our needs. Our main objective is learning how to apply machine learning to solve business problems. We are just asking for your help in developing a good process and guidance on which methods are best for a given business problem.
-
-If you develop unique intellectual property to solve our business problems, tell us and we will engage via a business development channel.
+Please refer to the terms and conditions.
 
 ## What's next? Will the all of the winning teams (or the selected few) be engaged to the future works?  What are the Terms & Conditions for future engagements?
 Yes, we are offering the opportunity to work with Western Power on future projects. Terms and conditions would probably evolve across projects depending on requirements. One scenario is that we establish a collaborative contracting arrangement (https://www.pwc.com.au/legal/assets/collaborative-contracting-mar18.pdf).
