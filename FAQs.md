@@ -27,9 +27,9 @@ One of the key objectives is collaboration and transfer of knowledge. We will co
 ## Evaluation scorecard
 ### Are you assessing the team or an individual? 
 We are assessing both individuals and teams, with a heavy emphasis on the team. The core challenges to complete are listed here:  
-* [Challenge 1 To Do List](https://github.com/cobleg/Power-Monitoring/wiki/Hack-A-Gig-Challenge-1:-Smart-Meters): It is necessary to complete each challenge for the team to be successful. The debrief will highlight the individuals that had the knowledge to actually deliver the solution. 
+* [Challenge 1 To Do List](https://github.com/cobleg/Hack-A-Gig/wiki/Hack-A-Gig-Challenge-1:-Smart-Meters): It is necessary to complete each challenge for the team to be successful. The debrief will highlight the individuals that had the knowledge to actually deliver the solution. 
 
-* [Challenge 2 To Do List](https://github.com/cobleg/Power-Monitoring/wiki/Hack-a-Gig-Challenge-2:-Task-list): For the PV challenge, you may complete one or both parts (Part A and/or Part B), but extra points will be awarded for successfully completing Part B (PV sizing)
+* [Challenge 2 To Do List](https://github.com/cobleg/Hack-A-Gig/wiki/Hack-a-Gig-Challenge-2:-Task-list): For the PV challenge, you may complete one or both parts (Part A and/or Part B), but extra points will be awarded for successfully completing Part B (PV sizing)
 
 Note that the cash prize will be awarded equally to team members across the winning teams. That is, the teams that satisfy all of the challenges in the smart meter problem.
 
