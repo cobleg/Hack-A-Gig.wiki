@@ -17,6 +17,7 @@ In Phase 2, we will be focused on applying what we have learned to confidential 
 ## Eligibility for the prize
 1. A completed entry form needs to be submitted to, and accepted by, the organizers. 
 2. Submit a the solution to the challenges as described in the to do list.
+
 Please refer to the terms and conditions for details.
 
 ## How to submit the signed agreement
