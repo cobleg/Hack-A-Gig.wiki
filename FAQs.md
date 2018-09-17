@@ -70,6 +70,7 @@ We are de-emphasising having the most accurate algorithm. We only need an algori
 # Data
 ## Where is the data?
 Challenge 1 (Smart meters): https://www.kaggle.com/jeanmidev/smart-meters-in-london
+
 Challenge 2 (Aerial images of buildings): https://github.com/bevancole/WP_PV_Image_Analysis/wiki
 
 # How do I get help?
