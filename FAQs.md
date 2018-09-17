@@ -26,9 +26,6 @@ Several options:
 2. Download, print-out, sign and hand in at a Perth Machine Learning Group meeting.
 3. Download, print-out, sign, scan and email the completed form to: grant.cobleneal@westernpower.com.au
 
-## What are "teacher points" and how do I earn them?
-One of the key objectives is collaboration and transfer of knowledge. We will conduct a survey at the end of our trial as part of a debriefing process. In the survey questionnaire, I will ask people who identify themselves as beginners or novices to nominate the person that helped them overcome any difficulties during the coding process.
-
 ## Evaluation scorecard
 ### Are you assessing the team or an individual? 
 We are assessing both individuals and teams, with a heavy emphasis on the team. The core challenges to complete are listed here:  
@@ -63,7 +60,12 @@ Addressing each challenge ([Challenge 1 To Do List](https://github.com/cobleg/Ha
 * Is it simple and based on verifiable evidence? (Yes/No)
 ### Collaboration
 * Good team player? ​(Yes/No)
-* Willing to share knowledge?​ (Yes/No)
+* Willing to share knowledge?​ (Yes/No) - judged by accumulating 'teacher points'
+
+## What are "teacher points" and how do I earn them?
+One of the key objectives is collaboration and transfer of knowledge. We will conduct a survey at the end of our trial as part of a debriefing process. In the survey questionnaire, I will ask people who identify themselves as beginners or novices to nominate the person that helped them overcome any difficulties during the coding process.
+
+
 
 We are de-emphasising having the most accurate algorithm. We only need an algorithm that is accurate enough. That allows for more than one team to win. This is not a winner takes all competition.
 
