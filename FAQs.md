@@ -20,7 +20,7 @@ In Phase 2, we will be focused on applying what we have learned to confidential 
 
 Please refer to the terms and conditions for details.
 
-## How to submit the signed agreement
+## How to submit the signed agreement (entry form)
 Several options:
 1. Attend one of the Briefing Opportunity events, print out and fill in the form and hand it in during one of the check-in sessions.
 2. Download, print-out, sign and hand in at a Perth Machine Learning Group meeting.
