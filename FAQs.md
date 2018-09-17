@@ -1,6 +1,8 @@
 # What is a 'Hack-A-Gig'
 As the moniker suggests, our machine learning trial is a hybrid of a hackathon and a 'gig economy' engagement. The hackagig operates in two phases:
+
 Phase 1: A hackathon competition over a period of six weeks. This is similar to competitions that Kaggle runs. 
+
 Phase 2: Engagement via a short-term contract, perhaps just a few days.
 
 In Phase 1, we are seeking a few outcomes simultaneously:
