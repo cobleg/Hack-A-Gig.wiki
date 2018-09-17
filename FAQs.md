@@ -52,7 +52,7 @@ Teams that have beginners will be awarded team work points, which when combined 
 Both, they are **_not_** mutually exclusive. We emphasise getting the work done in a collaborative, sharing process. Collaboration and getting the work done are not separable. There is a hard deadline of 25 October 2018.  
 
 ## What are the baseline criteria? E.g. loss function and/or accuracy or something else.  I think it is important these criteria are stated up front, so the members are informed.
-Addressing each challenge (https://github.com/cobleg/Power-Monitoring/wiki/To-do-list:-series-of-challenges) and satisfying the judging panel questions:
+Addressing each challenge ([Challenge 1 To Do List](https://github.com/cobleg/Hack-A-Gig/wiki/Hack-A-Gig-Challenge-1:-Smart-Meters); [Challenge 2 To Do List](https://github.com/cobleg/Hack-A-Gig/wiki/Hack-a-Gig-Challenge-2:-Task-list)) and satisfying the judging panel questions:
 
 ### Design
 * Can we understand it? (Yes/No)
