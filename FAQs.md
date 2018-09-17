@@ -65,8 +65,6 @@ Addressing each challenge ([Challenge 1 To Do List](https://github.com/cobleg/Ha
 ## What are "teacher points" and how do I earn them?
 One of the key objectives is collaboration and transfer of knowledge. We will conduct a survey at the end of our trial as part of a debriefing process. In the survey questionnaire, I will ask people who identify themselves as beginners or novices to nominate the person that helped them overcome any difficulties during the coding process.
 
-
-
 We are de-emphasising having the most accurate algorithm. We only need an algorithm that is accurate enough. That allows for more than one team to win. This is not a winner takes all competition.
 
 # Data
@@ -81,7 +79,7 @@ Send your questions via the Perth Machine Learning Group Slack channel (perthmlg
 ## Intellectual Property
 Please refer to the terms and conditions.
 
-## What's next? Will the all of the winning teams (or the selected few) be engaged to the future works?  What are the Terms & Conditions for future engagements?
+## What's next? Will all of the winning teams (or the selected few) be engaged to the future works?  What are the Terms & Conditions for future engagements?
 Yes, we are offering the opportunity to work with Western Power on future projects. Terms and conditions would probably evolve across projects depending on requirements. One scenario is that we establish a collaborative contracting arrangement (https://www.pwc.com.au/legal/assets/collaborative-contracting-mar18.pdf).
 
 ## Reading between the lines, there could be more than one winning team?  
