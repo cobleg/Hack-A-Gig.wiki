@@ -38,6 +38,8 @@ This file contains the most accurate set of labels for "PV" and "Not_PV".  The f
 while the following set of images are examples of larger commercial industrial PV system installations (generally >6kW):
 * PV images in the range 010,001 --> 019,999 (156 images)
 * Not PV images in the range 110,001 --> 119,999 (121 images)
+
+
 NB:  The number of samples is in this last set is limited in part because large systems are not as common. 
 
 ### PV_release_extra_v1.zip: 
