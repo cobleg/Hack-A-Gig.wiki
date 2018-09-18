@@ -5,7 +5,7 @@ This section provides a list of tasks to deliver a predictive algorithms that ac
 
 # Task list
 ## Download data
-* Download the images from : https://XXXXXXX
+* Download the images from OneDrive : [PV Challenge Images](https://1drv.ms/f/s!Aj9WsNLkQqAfgT6CpYob0wLyjQN7) (link expires 1/1/2019)
 * Develop a model using open source libraries (e.g. Python/Anaconda)
 
 ## Explore the data: "PV" vs "Not PV" 
