@@ -1,0 +1,1 @@
+The terms and conditions are contained in our Hack-A-Gig entry form.
