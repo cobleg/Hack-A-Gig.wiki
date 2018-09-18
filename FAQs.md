@@ -35,16 +35,6 @@ We are assessing both individuals and teams, with a heavy emphasis on the team. 
 
 Note that the cash prize will be awarded equally to team members across the winning teams. That is, the teams that satisfy all of the challenges in the smart meter problem.
 
-# BC alternative suggestion
-We want to encourage more advanced practitioners to team up with beginners that are keen to learn, but ensure that we reward contributors fairly.  To this end, we will be asking each team member to nominate themselves as:
-1. Beginner (not eligible for prize money), but learning from a more advanced user
-2. Experienced (eligible for prize money)
-
-Teams that have beginners will be awarded team work points, which when combined with the model accuracy will provide a formula for dividing the prize pool.  If we have equivalent accuracy from two winning teams, and one team has 4 members (1 experienced + 3 beginners), and the second team has only one member, the prize pool might be divided as follows:
-* Team 1 (1 experienced + 3 beginners): $6,000
-* Team 2 (1 experienced): $4,000
-
-
 ## What is the end goal (knowledge share/teaching or getting the work done)?  
 Both, they are **_not_** mutually exclusive. We emphasise getting the work done in a collaborative, sharing process. Collaboration and getting the work done are not separable. There is a hard deadline of 25 October 2018.  
 
