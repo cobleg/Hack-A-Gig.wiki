@@ -8,7 +8,7 @@
 * [Entry Form with Terms & Conditions](https://github.com/cobleg/Hack-A-Gig/wiki/Terms-and-conditions)
 # Key steps
 * [Challenge 1 To Do List](https://github.com/cobleg/Power-Monitoring/wiki/Hack-A-Gig-Challenge-1:-Smart-Meters)
-* [Challenge 2 To Do List](https://github.com/cobleg/Power-Monitoring/wiki/Hack-a-Gig-Challenge-2:-Task-list)
+* [Challenge 2 To Do List](https://github.com/cobleg/Hack-A-Gig/wiki/Hack-a-Gig-Challenge-2:-PV-Identification-and-Size-Prediction)
 # Help
 * [FAQs](https://github.com/cobleg/Power-Monitoring/wiki/FAQs)
 * [Get help](https://github.com/cobleg/Power-Monitoring/wiki/Chat)
