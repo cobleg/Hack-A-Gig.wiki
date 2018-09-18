@@ -61,7 +61,7 @@ We are de-emphasising having the most accurate algorithm. We only need an algori
 ## Where is the data?
 Challenge 1 (Smart meters): https://www.kaggle.com/jeanmidev/smart-meters-in-london
 
-Challenge 2 (Aerial images of buildings): ([See Challenge 2 Task list] https://github.com/cobleg/Hack-A-Gig/wiki/Hack-a-Gig-Challenge-2:-PV-Identification-and-Size-Prediction)
+Challenge 2 (Aerial images of buildings): [See Challenge 2 To Do List](https://github.com/cobleg/Hack-A-Gig/wiki/Hack-a-Gig-Challenge-2:-PV-Identification-and-Size-Prediction)
 
 # How do I get help?
 Send your questions via the Perth Machine Learning Group Slack channel (perthmlgroup). 
@@ -92,7 +92,7 @@ No maximum size.
 Yes, we will distribute GPU vouchers from Amazon Web Service at our discretion. Credits will be given in the spirit of inclusiveness and reducing barriers to developing machine learning capability. Note that only officially registered teams will be eligible for AWS credits.
 
 ## Will WP provide the PV images with proper labels?
-Yes. As described in [Challenge 2 To Do List](https://github.com/cobleg/Power-Monitoring/wiki/Hack-a-Gig-Challenge-2:-Task-list) we have provided a large number of images for training models, and have explained the level of labeling accuracy.  As with all real world problems accurate labeling is always a challenge, so we do expect that participants will find some incorrectly labelled images. 
+Yes. As described in [Challenge 2 To Do List](https://github.com/cobleg/Hack-A-Gig/wiki/Hack-a-Gig-Challenge-2:-PV-Identification-and-Size-Prediction) we have provided a large number of images for training models, and have explained the level of labeling accuracy.  As with all real world problems accurate labeling is always a challenge, so we do expect that participants will find some incorrectly labelled images. 
 
 
 ## Useful information & links
