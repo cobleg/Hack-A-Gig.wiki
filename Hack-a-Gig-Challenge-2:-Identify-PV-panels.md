@@ -1,5 +1,3 @@
-### *** Images for this challenge are going through final review (14/9).  Check back in the next few days.  ***
-
 # Introduction
 The objective of this challenge is to define a model that can accurately predict whether a land parcel has PV (PhotoVoltaic) panels installed or not.  Examples of the images can be seen in the [PV example images](https://github.com/cobleg/Power-Monitoring/tree/master/PV_Image_examples) folder.
 
