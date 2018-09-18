@@ -1,1 +1,1 @@
-The terms and conditions are contained in our Hack-A-Gig entry form.
+The terms and conditions are contained in our [hack-A-Gig entry form](https://westernpowerwa-my.sharepoint.com/:b:/g/personal/grant_cobleneal_westernpower_com_au/EQFXp4cbiS5OuazbbBGOwKgBc_QvlHxyqpS1Dt5Mec0jxw?e=QWqAOd).
