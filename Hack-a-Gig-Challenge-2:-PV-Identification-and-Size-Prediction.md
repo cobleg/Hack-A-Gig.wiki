@@ -18,13 +18,13 @@ Files in the two folders are named slightly differently, with the first part of 
 * Not_PV file names -> "100001_cropped.jpg"
 
 
-Included in the data download is approximately 6000 images with "PV" systems installed, and 9000 images with "No PV" system installed. While the data labels have been heavily scrutinised, there is a higher confidence in the labels on the lower numbered images. These include:
-* PV images in the range 000001 --> 019999 (~1600 images)
-* Not PV images in the range 100001 --> 119999 (~2000 images)
+Included in the data download is approximately 9950 images with "PV" systems installed, and 6566 images with "No PV" system installed. While the data labels have been heavily scrutinised, there is a higher confidence in the labels on the lower numbered images. These include:
+* PV images in the range 000001 --> 019999 (1792 images)
+* Not PV images in the range 100001 --> 119999 (2113 images)
 
 Images in the following ranges have reviewed, but not to the same degree, so there may be incorrectly labelled images in these sets:
-* PV images above 020000 --> (~8000 images)
-* Not PV images above 120000 --> (~4000 images)
+* PV images above 020000 --> (~8158 images)
+* Not PV images above 120000 --> (~4453 images)
 
 NB:  If you do identify incorrectly labelled data, please provide a list to the organisers, so the errors can be corrected.  Contributions to cleaning the data will also be recognised.
 
