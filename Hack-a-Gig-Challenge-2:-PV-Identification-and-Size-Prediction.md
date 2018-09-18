@@ -32,8 +32,8 @@ All the "Not_PV" images have a much simpler label ("100001_cropped.jpg"):
 
 ### PV_release_clean_v1.zip: 
 This file contains the most accurate set of labels for "PV" and "Not_PV".  The following set includes mainly residential land parcels:
-* PV images in the range 000001 --> 010,000 (1636 images)
-* Not PV images in the range 100,001 --> 110,000 (1992 images)
+* PV images in the range 000001 --> 010,000 (1,636 images)
+* Not PV images in the range 100,001 --> 110,000 (1,992 images)
 
 while the following set of images are examples of larger commercial industrial PV system installations (generally >6kW):
 * PV images in the range 010,001 --> 019,999 (156 images)
@@ -42,8 +42,9 @@ NB:  The number of samples is in this last set is limited in part because large 
 
 ### PV_release_extra_v1.zip: 
 This file contains a larger set of images to assist with training and testing of models.  Images in this zip file have been reviewed, but not to the same degree, so there may be incorrectly labelled images in this set:
-* PV images above 020,000 --> (~8158 images)
-* Not PV images above 120,000 --> (~4453 images)
+* PV images above 020,000 --> (8,158 images)
+* Not PV images above 120,000 --> (4,453 images)
+
 
 NB:  If you do identify incorrectly labelled data, please provide a list to the organisers, so the errors can be corrected.  Contributions to cleaning the data will also be recognised.
 
