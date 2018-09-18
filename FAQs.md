@@ -39,7 +39,7 @@ Note that the cash prize will be awarded equally to team members across the winn
 Both, they are **_not_** mutually exclusive. We emphasise getting the work done in a collaborative, sharing process. Collaboration and getting the work done are not separable. There is a hard deadline of 25 October 2018.  
 
 ## What are the baseline criteria? E.g. loss function and/or accuracy or something else.  I think it is important these criteria are stated up front, so the members are informed.
-Addressing each challenge ([Challenge 1 To Do List](https://github.com/cobleg/Hack-A-Gig/wiki/Hack-A-Gig-Challenge-1:-Smart-Meters); [Challenge 2 To Do List](https://github.com/cobleg/Hack-A-Gig/wiki/Hack-a-Gig-Challenge-2:-Task-list)) and satisfying the judging panel questions:
+Addressing each challenge ([Challenge 1 To Do List](https://github.com/cobleg/Hack-A-Gig/wiki/Hack-A-Gig-Challenge-1:-Smart-Meters); [Challenge 2 To Do List](https://github.com/cobleg/Hack-A-Gig/wiki/Hack-a-Gig-Challenge-2:-PV-Identification-and-Size-Prediction)) and satisfying the judging panel questions:
 
 ### Design
 * Can we understand it? (Yes/No)
@@ -61,7 +61,7 @@ We are de-emphasising having the most accurate algorithm. We only need an algori
 ## Where is the data?
 Challenge 1 (Smart meters): https://www.kaggle.com/jeanmidev/smart-meters-in-london
 
-Challenge 2 (Aerial images of buildings): https://github.com/bevancole/WP_PV_Image_Analysis/wiki
+Challenge 2 (Aerial images of buildings): ([See Challenge 2 Task list] https://github.com/cobleg/Hack-A-Gig/wiki/Hack-a-Gig-Challenge-2:-PV-Identification-and-Size-Prediction)
 
 # How do I get help?
 Send your questions via the Perth Machine Learning Group Slack channel (perthmlgroup). 
