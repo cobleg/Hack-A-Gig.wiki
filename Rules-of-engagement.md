@@ -8,10 +8,11 @@ The deliverables are:
 * Demonstration/description of collaboration.
 
 # How do you win?
-* More than one team can win. 
+* Satisfy the challenge criteria, complete the To Do List and submit a signed entry form.
 * The solution must predict the outcome to an accuracy of at least 80% to be eligible to win. 
 * You need to present/document your narrative (such that an educated Layperson can understand your explanation).
 * Entries that demonstrate collaboration will be looked upon favourably. So provide evidence of collaboration in your narrative. 
+* Note that more than one team can win. 
 
 # What do you win?
 * A share of a $10,000 prize pool per challenge. 
