@@ -51,17 +51,13 @@ This file contains a larger set of images to assist with training and testing of
 NB:  If you do identify incorrectly labelled data, please provide a list to the organisers, so the errors can be corrected.  Contributions to cleaning the data will also be recognised.
 
 
-## Explore the data: "PV" vs "Not PV" 
+## Part A - Explore the data: "PV" vs "Not PV"  
 Explore the images provided in both the "PV" and "Not_PV" folders to gain an understanding of the variation that exists in the images.  You will see that the images vary considerably in size and style of land parcel, ranging from residential through to industrial (larger) and finally to large land parcels (e.g. farms and schools) where the PV system might only be visible in a small portion of the image.
 
 While the images have been extracted based on the parcel boundaries, there may be cases where there appears to be multiple dwellings on the one land parcel.  This can occur with strata titles, for example.
 
 
-## Explore the data: PV sizing
-
-
-
-## Explore the data: PV sizing
+## Part B - Explore the data: PV sizing
 All the PV images have been named with metadata included to assist with part B of this challenge as described above.  The panel count is the most important information for this challenge.
 
 While it would be nice to have a model that predicts the kW system size based on panel age, for example, we do not envisage that this will be achieved.    
@@ -71,7 +67,7 @@ NB:  Western Power has not been able to assess the accuracy of this labeling app
 ## Prepare the Data
 To avoid developing a model that over fits on the training data, we recommend that you split the data into a training and validation set, as described in fast.ai.
 ## Develop candidate models
-* Develop and train models to predict either or both of these challenges.
+* Develop and train models to predict one or both of these challenges.
 * Create a test harness to score the model against the hold out sample.
 ## Assess performance
 * We expect the PV identification (part A) will achieve results in the high 90% accuracy of prediction on a hold out sample. To assist in understanding how the model is progressing, we encourage participants to register their progressive results in the informal public leader board spreadsheet (See the Part A sheet in the [public leader board](https://westernpowerwa-my.sharepoint.com/:x:/g/personal/grant_cobleneal_westernpower_com_au/EZbkgZEcpMVJixsOH8UXbrIBdW9q2phtKOUhKYURhvUTGg?e=oFa118)).   This should include team name, hold-out sample size and prediction accuracy on the hold-out sample.
