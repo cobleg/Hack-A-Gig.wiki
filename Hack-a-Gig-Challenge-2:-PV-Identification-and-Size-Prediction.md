@@ -9,7 +9,7 @@ This section provides a list of tasks to deliver a predictive algorithms that ac
 * This will include 2 files (PV_release_clean_v1.zip and PV_release_extra_v1.zip)
 
 ## Explore the data 
-Included in the data download (two zip files) is approximately 9950 images with "PV" systems installed, and 6566 images with "No PV" system installed.  Each zip file has images in two folders ("PV" and "Not_PV")
+Included in the data download (two zip files) is approximately 9,950 images with "PV" systems installed, and 6,566 images with "No PV" system installed.  Each zip file has images in two folders ("PV" and "Not_PV")
 
 Files in the two folders are named slightly differently, with the first part of each file name providing a unique image number (e.g. 000001 and 100001 as shown below).  All the "PV" images are less than 100,000, and all the "Not_PV" images are greater than 100,000. 
 
@@ -32,18 +32,18 @@ All the "Not_PV" images have a much simpler label ("100001_cropped.jpg"):
 
 ### PV_release_clean_v1.zip: 
 This file contains the most accurate set of labels for "PV" and "Not_PV".  The following set includes mainly residential land parcels:
-* PV images in the range 000001 --> 019999 (1636 images)
-* Not PV images in the range 100001 --> 119999 (1992 images)
+* PV images in the range 000001 --> 010,000 (1636 images)
+* Not PV images in the range 100,001 --> 110,000 (1992 images)
 
 while the following set of images are examples of larger commercial industrial PV system installations (generally >6kW):
-* PV images in the range 010001 --> 019999 (156 images)
-* Not PV images in the range 110001 --> 119999 (121 images)
+* PV images in the range 010,001 --> 019,999 (156 images)
+* Not PV images in the range 110,001 --> 119,999 (121 images)
 NB:  The number of samples is in this last set is limited in part because large systems are not as common. 
 
 ### PV_release_extra_v1.zip: 
 This file contains a larger set of images to assist with training and testing of models.  Images in this zip file have been reviewed, but not to the same degree, so there may be incorrectly labelled images in this set:
-* PV images above 020000 --> (~8158 images)
-* Not PV images above 120000 --> (~4453 images)
+* PV images above 020,000 --> (~8158 images)
+* Not PV images above 120,000 --> (~4453 images)
 
 NB:  If you do identify incorrectly labelled data, please provide a list to the organisers, so the errors can be corrected.  Contributions to cleaning the data will also be recognised.
 
