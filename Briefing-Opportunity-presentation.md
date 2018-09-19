@@ -1,1 +1,1 @@
-The presentation from the Briefing Opportunity can be found [here](https://westernpowerwa-my.sharepoint.com/:p:/g/personal/grant_cobleneal_westernpower_com_au/EV1wBJd_waRDqA89OXeGh4IBC7e1z1xUtvXrOEMPUdrC1w?e=NLcbaW).
+The presentation from the Briefing Opportunity can be found [here](https://westernpowerwa-my.sharepoint.com/:p:/g/personal/grant_cobleneal_westernpower_com_au/EV1wBJd_waRDqA89OXeGh4IB5hYs23QUFk315PqXGnYZ6g?e=VcXiam).
