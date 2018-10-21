@@ -8,6 +8,13 @@ This section provides a list of tasks to deliver a predictive algorithms that ac
 * Download the images from OneDrive : [PV Challenge Images](https://1drv.ms/f/s!Aj9WsNLkQqAfgT6CpYob0wLyjQN7) (link expires 1/1/2019)
 * This will include 2 files (PV_release_clean_v1.zip and PV_release_extra_v1.zip)
 
+## Updated Image List 21/10/2018
+* As a result of feedback from participants we have removed a number of images that were falsely labelled (9 from the clean Not_PV group, 35 from the extra Not_PV group, and 1 from the extra PV group)
+* We have published version 2 of the data (PV_release_clean_v2.zip and PV_release_extra_v2.zip) in OneDrive : [PV Challenge Images V2](https://1drv.ms/f/s!Aj9WsNLkQqAfgT6CpYob0wLyjQN7) 
+* We have also provided 3 shell scripts that can be used to delete the falsely labelled images.  You may want to use these instead of re-extracting the images from the zip files
+
+
+
 ## Explore the data 
 Included in the data download (two zip files) is approximately 9,950 images with "PV" systems installed, and 6,566 images with "No PV" system installed.  Each zip file has images in two folders ("PV" and "Not_PV")
 
